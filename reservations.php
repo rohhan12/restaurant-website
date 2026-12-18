@@ -43,7 +43,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 include 'header.php';
 ?>
 <main>
-    <div class="header" style = "background-image:url(images/reserve.jpg);">
+    <div class="header" style = "background-image:url(images/reserve-banner.jpg);">
         <h1>Reserve a Table</h1>
         <p>Book your table for an unforgettable dining experience</p>
     </div>

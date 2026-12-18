@@ -11,7 +11,7 @@ include 'header.php';
 <main>
     <section class="hero">
         <div class="hero-slider">
-            <div class="slide active" style="background-image:url('images/restaurant.jpg')">
+            <div class="slide active" style="background-image:url('images/restaurant-banner.jpg')">
                 <div class="slide-overlay"></div>
                 <div class="hero-content">
                     <h1>Welcome to Urban Spice</h1>
@@ -20,7 +20,7 @@ include 'header.php';
                 </div>
             </div>
 
-            <div class="slide" style="background-image:url('images/reserve.jpg')">
+            <div class="slide" style="background-image:url('images/reserve-banner.jpg')">
                 <div class="slide-overlay"></div>
                 <div class="hero-content">
                     <h1>Reserve Your Table</h1>
@@ -29,7 +29,7 @@ include 'header.php';
                 </div>
             </div>
 
-            <div class="slide" style="background-image:url('images/cocktail.jpg')">
+            <div class="slide" style="background-image:url('images/cocktail-banner.jpg')">
                 <div class="slide-overlay"></div>
                 <div class="hero-content">
                     <h1>Crafted Cocktails</h1>
@@ -46,7 +46,7 @@ include 'header.php';
     <br><br>
     <section class="about container">
         <div class="about-grid">
-            <img src="images/restaurant_interior.jpg" alt="Restaurant">
+            <img src="images/restaurant-interior.jpg" alt="Restaurant">
             <div>
                 <h2>Our Story</h2>
                 <p>Urban Spice represents Indian food in all its eccentricity 
